@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<body>
+<script>
+  const code = new URLSearchParams(window.location.search).get('code');
+  if (code) {
+    document.body.innerHTML = '<h2>Твой код:</h2><p style="font-size:18px;word-break:break-all">' + code + '</p><p>Скопируй этот код и отправь боту.</p>';
+  } else {
+    document.body.innerHTML = '<p>Код не найден.</p>';
+  }
+</script>
+</body>
+</html>
